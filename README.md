@@ -63,7 +63,13 @@
 </h3>
 
 <p align="center">
- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=otake-code&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook&langs_count=8&cache_seconds=86400&custom_title=%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86%E8%A8%80%E8%AA%9E" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=otake-code&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=otake-code&theme=tokyonight&utcOffset=9" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=otake-code&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=otake-code&theme=tokyonight" />
 </p>
 
 
